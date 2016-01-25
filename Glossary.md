@@ -38,6 +38,9 @@ Credential Service Provider (CSP)
 
 #### I
 
+Identity Proofing
+> The process by which a CSP and a RA collect and verify information about a person for the purpose of issuing credentials to that person
+
 Identity Resolution	
 > The ability to distinguish a person from all others within the context of the total population of persons of interest
 
