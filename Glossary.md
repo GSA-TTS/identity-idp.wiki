@@ -10,6 +10,18 @@ The goal of the glossary is to define common Identity terms so that all parties 
 #### B
 
 #### C
+
+Credential
+
+> An object or data structure that authoritatively binds an identity (and optionally, additional attributes) to a token possessed and controlled by a Subscriber. 
+> SOURCE: SP 800-63
+
+> Evidence attesting to one’s right to credit or authority.
+> SOURCE: FIPS 201
+
+> Evidence or testimonials that support a claim of identity or assertion of an attribute and usually are intended to be used more than once.
+> SOURCE: CNSSI-4009
+
 Credential Service Provider (CSP)
 > A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#) and [Verifiers](#) that it operates. A CSP may be an independent third party, or may issue credentials for its own use
 
