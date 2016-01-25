@@ -65,6 +65,9 @@ Null Identity
 
 #### R
 
+Registration Authority (RA)
+>A trusted entity that establishes and vouches for the identity or attributes of a Subscriber to a CSP. The RA may be an integral part of a CSP, or it may be independent of a CSP, but it has a relationship to the CSP(s)
+
 #### S
 
 #### T
