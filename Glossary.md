@@ -24,6 +24,7 @@ Credential
 
 Credential Service Provider (CSP)
 > A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#) and [Verifiers](#) that it operates. A CSP may be an independent third party, or may issue credentials for its own use
+> SOURCE: SP 800-63
 
 #### D
 
