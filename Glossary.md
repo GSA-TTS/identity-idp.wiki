@@ -37,6 +37,9 @@ Credential Service Provider (CSP)
 
 #### I
 
+Identity Resolution	
+> The ability to distinguish a person from all others within the context of the total population of persons of interest
+
 #### J
 
 #### K
