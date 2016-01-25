@@ -51,6 +51,9 @@ Identity Resolution
 
 #### N
 
+Null Identity
+>  An identity record present in the database that is missing one or more of the attributes included in an analysis that causes a search error and renders that record invalid for the purpose of the analysis
+
 #### O
 
 #### P
