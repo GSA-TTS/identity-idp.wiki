@@ -41,6 +41,10 @@ Credential Service Provider (CSP)
 Identity Proofing
 > The process by which a CSP and a RA collect and verify information about a person for the purpose of issuing credentials to that person
 
+Identity Provider (IdP)
+> An Identity Provider, also known as Identity Assertion Provider, is responsible for (a) providing identifiers for users looking to interact with a system, and (b) asserting to such a system that such an identifier presented by a user is known to the provider, and (c) possibly providing other information about the user that is known to the provider.
+> an Identity Provider can be described as a Service Provider for storing identity profiles and offering incentives to other SPs with the aim of federating user identities
+
 Identity Resolution	
 > The ability to distinguish a person from all others within the context of the total population of persons of interest
 
