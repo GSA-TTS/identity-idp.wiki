@@ -7,6 +7,9 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 #### A
 
+Attribute
+> A claim of a named quality or characteristic inherent in or ascribed to someone or something. 
+
 #### B
 
 #### C
@@ -23,7 +26,7 @@ Credential
 > SOURCE: CNSSI-4009
 
 Credential Service Provider (CSP)
-> A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#) and [Verifiers](#) that it operates. A CSP may be an independent third party, or may issue credentials for its own use
+> A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#) and [Verifiers](#) that it operates. A CSP may be an independent third party, or may issue credentials for its own use.
 > SOURCE: SP 800-63
 
 > A CSP is often also an [IdP](#).
@@ -41,7 +44,7 @@ Credential Service Provider (CSP)
 #### I
 
 Identity Proofing
-> The process by which a CSP and a RA collect and verify information about a person for the purpose of issuing credentials to that person
+> The process by which a CSP and a RA collect and verify information about a person for the purpose of issuing credentials to that person.
 
 Identity Provider (IdP)
 > An Identity Provider, also known as Identity Assertion Provider, is responsible for (a) providing identifiers for users looking to interact with a system, and (b) asserting to such a system that such an identifier presented by a user is known to the provider, and (c) possibly providing other information about the user that is known to the provider.
@@ -49,7 +52,7 @@ Identity Provider (IdP)
 > An Identity Provider can be described as a Service Provider for storing identity profiles and offering incentives to other SPs with the aim of federating user identities. 
 
 Identity Resolution	
-> The ability to distinguish a person from all others within the context of the total population of persons of interest
+> The ability to distinguish a person from all others within the context of the total population of persons of interest.
 
 #### J
 
@@ -62,7 +65,7 @@ Identity Resolution
 #### N
 
 Null Identity
->  An identity record present in the database that is missing one or more of the attributes included in an analysis that causes a search error and renders that record invalid for the purpose of the analysis
+>  An identity record present in the database that is missing one or more of the attributes included in an analysis that causes a search error and renders that record invalid for the purpose of the analysis.
 
 #### O
 
@@ -73,7 +76,7 @@ Null Identity
 #### R
 
 Registration Authority (RA)
-> A trusted entity that establishes and vouches for the identity or attributes of a Subscriber to a CSP. The RA may be an integral part of a CSP, or it may be independent of a CSP, but it has a relationship to the CSP(s)
+> A trusted entity that establishes and vouches for the identity or attributes of a Subscriber to a CSP. The RA may be an integral part of a CSP, or it may be independent of a CSP, but it has a relationship to the CSP(s).
 
 #### S
 
