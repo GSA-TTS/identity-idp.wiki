@@ -86,6 +86,18 @@ Registration Authority (RA)
 
 #### V
 
+Verifier
+> An entity that verifies the Claimant’s identity by verifying the
+Claimant’s possession and control of a token using an authentication
+protocol. To do this, the Verifier may also need to validate
+credentials that link the token and identity and check their status.
+SOURCE: SP 800-63
+
+> An entity which is or represents the entity requiring an authenticated
+identity. A verifier includes the functions necessary for engaging in
+authentication exchanges.
+SOURCE: FIPS 196
+
 #### W
 
 #### X
