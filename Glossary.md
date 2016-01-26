@@ -7,9 +7,6 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 #### A
 
-Attribute
-> A claim of a named quality or characteristic inherent in or ascribed to someone or something. 
-
 #### B
 
 #### C
@@ -45,6 +42,9 @@ Entitlement
 #### H
 
 #### I
+
+Identity Attribute
+> A property of a Digital Subject that may have zero or more values. Generally known as an "attribute" (name, first name, shoe size, social security number, religion, marital status, etc.) in digital form (so it's attached to a Digital Subject). The attributes exist whether or not they have a value and whether or not they're part of a Claim.
 
 Identity Proofing
 > The process by which a CSP and a RA collect and verify information about a person for the purpose of issuing credentials to that person.
