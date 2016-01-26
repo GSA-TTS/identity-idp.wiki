@@ -35,6 +35,9 @@ Credential Service Provider (CSP)
 
 #### E
 
+Entitlement
+>Documents that indicate that the holder is eligible for a service or benefit, such as health care.
+
 #### F
 
 #### G
@@ -74,6 +77,11 @@ Null Identity
 #### Q
 
 #### R
+
+Relying Party
+> An entity that relies upon the subscriber’s credentials, typically to process a transaction or grant access to information or a system. SOURCE: CNSSI-4009
+
+> An entity that relies upon the Subscriber's token and credentials or a Verifier's assertion of a Claimant’s identity, typically to process a transaction or grant access to information or a system. SOURCE: SP 800-63
 
 Registration Authority (RA)
 > A trusted entity that establishes and vouches for the identity or attributes of a Subscriber to a CSP. The RA may be an integral part of a CSP, or it may be independent of a CSP, but it has a relationship to the CSP(s).
