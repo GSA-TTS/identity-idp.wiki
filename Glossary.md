@@ -7,6 +7,18 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 #### -A-
 
+**Attribute Aggregation**
+
+**Aggregation Agent**
+
+**Access Decision Point**
+
+**Attribute-Based Access Control**
+
+**(Single-Source) Attribute Providers**
+
+**(Multi-Source) Attribute Providers**
+
 **Attribute Exchange**
 
 **Attribute Query**
@@ -19,9 +31,13 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 #### -B-
 
-**(Double) Blind Privacy**	
+**(Double) Blind Privacy** 
+> A privacy architecture that allows the [IdP](#) and [RP](#) to collaborate with each other without the need for reading or modifying any User data traveling through the network with the intent there is zero disclosure of [PII](#).
 
 **(Triple) Blind Privacy**
+> A privacy architecture that includes the [Double Blind Privacy](#) model, with the addition of the [Hub](#) having zero disclosure  to User’s [PII](#).
+
+> SOURCE [Privacy By Design](https://www.ipc.on.ca/images/Resources/operationalizing-pbd-guide.pdf) | [SecureKey](http://securekey.com/wp-content/uploads/2015/09/SK-UN117-Trust-Framework-SecureKey-Concierge-Canada.pdf)
 
 #### -C-
 
@@ -65,11 +81,13 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 #### -F-
 
+**Federation**
+
 **Fraud Detection**	
 
 **Fraud Indicator**
 
-**Fraud Signals**
+**Fraud Signaling**
 
 #### -G-
 
@@ -80,9 +98,11 @@ The goal of the glossary is to define common Identity terms so that all parties 
 **Hashing Algorithm**
 
 **Hub**
->Hub is the service provider that requests and obtains an identity assertion from an [IdP](#) on behalf of a user. On the basis of this assertion, the SP can make an access control decision - it can decide whether to perform some service for the connected principal. _Will be revised as we make progress_ 
+>Hub is the idea of an identity "traffic controller" that interacts with requesters and requestees during an identity authentication workflow. It "manages communications between Users, [RP](#) and [IdP](#). It makes sure that users can _assert_ their identities securely and safely, and that relying parties can be confident that users are who they say they are." 
 
->SOURCE: Wikipedia
+On the basis of this _assertion_, the Hub can aid in making an access control decision - it can decide whether to perform some service for the connecting parties. _Will be revised as we make progress_ 
+
+>SOURCE: [Wikipedia](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language)| [UK Digital Services](https://www.gov.uk/service-manual/identity-assurance)
 
 #### -I-
 
@@ -140,6 +160,13 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Matching Service**
 
+**Modeling for Authentication Solution**
+> Two Party Model - User and Service Provider
+> Three Party Model - User, Identity Provider and Service Provider
+> Four Party model - User, Identity Provider, Attribute Provider and Service Provider
+
+> SOURCE: [NISTIR 7817](http://nvlpubs.nist.gov/nistpubs/ir/2012/NIST.IR.7817.pdf)
+
 #### -N-
 
 **Null Identity**
@@ -148,6 +175,8 @@ The goal of the glossary is to define common Identity terms so that all parties 
 #### -O-
 
 #### -P-
+
+**Personally Identifiable Information (PII)**
 
 **Privilege**
 
@@ -165,7 +194,8 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Relying Party**
 > An entity that relies upon the subscriber’s credentials, typically to process a transaction or grant access to information or a system. 
-> SOURCE: CNSSI-4009
+
+> SOURCE: [CNSSI-4009](#)
 
 > An entity that relies upon the Subscriber's token and credentials or a Verifier's assertion of a Claimant’s identity, typically to process a transaction or grant access to information or a system. SOURCE: SP 800-63
 
@@ -181,6 +211,8 @@ The goal of the glossary is to define common Identity terms so that all parties 
 **Service Provider (SP)**
 
 #### -T-
+
+**Trust Framework Solutions**
 
 #### -U-
 
