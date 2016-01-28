@@ -100,9 +100,9 @@ The goal of the glossary is to define common Identity terms so that all parties 
 **Hub**
 >Hub is the idea of an identity "traffic controller" that interacts with requesters and requestees during an identity authentication workflow. It "manages communications between Users, [RP](#) and [IdP](#). It makes sure that users can _assert_ their identities securely and safely, and that relying parties can be confident that users are who they say they are." 
 
-On the basis of this _assertion_, the Hub can aid in making an access control decision - it can decide whether to perform some service for the connecting parties. _Will be revised as we make progress_ 
+>On the basis of this _assertion_, the Hub can aid in making an access control decision - it can decide whether to perform some service for the connecting parties. _Will be revised as we make progress_ 
 
->SOURCE: [Wikipedia](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language)| [UK Digital Services](https://www.gov.uk/service-manual/identity-assurance)
+>SOURCE: [Wikipedia](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) | [UK Digital Services](https://www.gov.uk/service-manual/identity-assurance)
 
 #### -I-
 
