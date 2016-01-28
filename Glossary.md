@@ -5,25 +5,25 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 ***
 
-#### A
+#### -A-
 
-*Attribute Exchange*
+**Attribute Exchange**
 
-*Attribute Query*
+**Attribute Query**
 
-*Authentication (AuthN)*
+**Authentication (AuthN)**
 
-*(Mutual) Authentication*
+**(Mutual) Authentication**
 
-*Authorization (AuthZ)*
+**Authorization (AuthZ)**
 
-#### B
+#### -B-
 
-*(Double) Blind Privacy*	
+**(Double) Blind Privacy**	
 
-*(Triple) Blind Privacy*
+**(Triple) Blind Privacy**
 
-#### C
+#### -C-
 
 **Credential**
 
@@ -36,15 +36,15 @@ The goal of the glossary is to define common Identity terms so that all parties 
 > Evidence or testimonials that support a claim of identity or assertion of an attribute and usually are intended to be used more than once.
 > SOURCE: CNSSI-4009
 
-*Credential Service Provider (CSP)*
+**Credential Service Provider (CSP)**
 > A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#) and [Verifiers](#) that it operates. A CSP may be an independent third party, or may issue credentials for its own use.
 > SOURCE: SP 800-63
 
 > A CSP is often also an [IdP](#).
 
-#### D
+#### -D-
 
-#### E
+#### -E-
 
 **Encryption**
 
@@ -63,24 +63,28 @@ The goal of the glossary is to define common Identity terms so that all parties 
 	
 **Evidence Verification Service**
 
-#### F
+#### -F-
 
 **Fraud Detection**	
 
 **Fraud Indicator**
 
-#### G
+**Fraud Signals**
 
-#### H
+#### -G-
+
+#### -H-
 
 **Hash**
 
 **Hashing Algorithm**
 
 **Hub**
->Hub is the service provider that requests and obtains an identity assertion from an [IdP](#) on behalf of a user. On the basis of this assertion, the SP can make an access control decision - it can decide whether to perform some service for the connected principal. _Will be revised as we make progress_ SOURCE: Wikipedia
+>Hub is the service provider that requests and obtains an identity assertion from an [IdP](#) on behalf of a user. On the basis of this assertion, the SP can make an access control decision - it can decide whether to perform some service for the connected principal. _Will be revised as we make progress_ 
 
-#### I
+>SOURCE: Wikipedia
+
+#### -I-
 
 **Identity Access Management (IAM)**
 
@@ -108,9 +112,9 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Identity Trust Framework**
 
-#### J
+#### -J-
 
-#### K
+#### -K-
 
 **Key**
 
@@ -122,7 +126,7 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **(Asymmetric) Key**
 
-#### L
+#### -L-
 
 **Local ID**
 	
@@ -132,18 +136,18 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Level Of Assurance (LOA)**
 
-#### M
+#### -M-
 
 **Matching Service**
 
-#### N
+#### -N-
 
-Null Identity
+**Null Identity**
 >  An identity record present in the database that is missing one or more of the attributes included in an analysis that causes a search error and renders that record invalid for the purpose of the analysis.
 
-#### O
+#### -O-
 
-#### P
+#### -P-
 
 **Privilege**
 
@@ -155,44 +159,49 @@ Null Identity
 
 **(De)provisioning**
 
-#### Q
+#### -Q-
 
-#### R
+#### -R-
 
-Relying Party
-> An entity that relies upon the subscriber’s credentials, typically to process a transaction or grant access to information or a system. SOURCE: CNSSI-4009
+**Relying Party**
+> An entity that relies upon the subscriber’s credentials, typically to process a transaction or grant access to information or a system. 
+> SOURCE: CNSSI-4009
 
 > An entity that relies upon the Subscriber's token and credentials or a Verifier's assertion of a Claimant’s identity, typically to process a transaction or grant access to information or a system. SOURCE: SP 800-63
 
-Registration Authority (RA)
+**Registration Authority (RA)**
 > A trusted entity that establishes and vouches for the identity or attributes of a Subscriber to a CSP. The RA may be an integral part of a CSP, or it may be independent of a CSP, but it has a relationship to the CSP(s).
 
-#### S
+**Risk**
 
-Service Provider (SP)
+**Risk Factor**
 
-#### T
+#### -S-
 
-#### U
+**Service Provider (SP)**
 
-#### V
+#### -T-
 
-Verifier
+#### -U-
+
+#### -V-
+
+**Verifier**
 > An entity that verifies the Claimant’s identity by verifying the
 Claimant’s possession and control of a token using an authentication
 protocol. To do this, the Verifier may also need to validate
 credentials that link the token and identity and check their status.
-SOURCE: SP 800-63
+>SOURCE: SP 800-63
 
 > An entity which is or represents the entity requiring an authenticated
 identity. A verifier includes the functions necessary for engaging in
 authentication exchanges.
-SOURCE: FIPS 196
+>SOURCE: FIPS 196
 
-#### W
+#### -W-
 
-#### X
+#### -X-
 
-#### Y
+#### -Y-
 
-#### Z
+#### -Z-
