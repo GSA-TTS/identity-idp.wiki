@@ -44,17 +44,17 @@ The goal of the glossary is to define common Identity terms so that all parties 
 **Credential**
 
 > An object or data structure that authoritatively binds an identity (and optionally, additional attributes) to a token possessed and controlled by a Subscriber. 
-> SOURCE: SP 800-63
+> SOURCE: [SP 800-63](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
 
 > Evidence attesting to one’s right to credit or authority.
-> SOURCE: FIPS 201
+> SOURCE: [FIPS 201](http://csrc.nist.gov/publications/fips/fips201-1/FIPS-201-1-chng1.pdf)
 
 > Evidence or testimonials that support a claim of identity or assertion of an attribute and usually are intended to be used more than once.
-> SOURCE: CNSSI-4009
+> SOURCE: [CNSSI-4009](http://www.ncsc.gov/nittf/docs/CNSSI-4009_National_Information_Assurance.pdf) | [Searchable Source](http://www.fismapedia.org/index.php/Category:CNSSI_4009_Terms)
 
 **Credential Service Provider (CSP)**
 > A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#) and [Verifiers](#) that it operates. A CSP may be an independent third party, or may issue credentials for its own use.
-> SOURCE: SP 800-63
+> SOURCE: [SP 800-63](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
 
 > A CSP is often also an [IdP](#).
 
@@ -72,6 +72,10 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Entitlement**
 >Documents that indicate that the holder is eligible for a service or benefit, such as health care.
+
+>A set of rules, defined by the IT resource owner, for managing access to a resource (asset, service, or entity) and for what purpose.  A User's level of access is conditioned not only by your identity but is also likely to be constrained by a number of further security considerations.
+
+>SOURCE [Entities and Entitlement](http://blog.opengroup.org/2012/08/07/entities-and-entitlement-the-bigger-picture-of-identity-management/)
 
 **Evidence Verifier**
 
@@ -162,7 +166,9 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Modeling for Authentication Solution**
 > Two Party Model - User and Service Provider
+
 > Three Party Model - User, Identity Provider and Service Provider
+
 > Four Party model - User, Identity Provider, Attribute Provider and Service Provider
 
 > SOURCE: [NISTIR 7817](http://nvlpubs.nist.gov/nistpubs/ir/2012/NIST.IR.7817.pdf)
@@ -195,7 +201,7 @@ The goal of the glossary is to define common Identity terms so that all parties 
 **Relying Party**
 > An entity that relies upon the subscriber’s credentials, typically to process a transaction or grant access to information or a system. 
 
-> SOURCE: [CNSSI-4009](#)
+> SOURCE: [CNSSI-4009](http://www.ncsc.gov/nittf/docs/CNSSI-4009_National_Information_Assurance.pdf) | [Searchable Source](http://www.fismapedia.org/index.php/Category:CNSSI_4009_Terms)
 
 > An entity that relies upon the Subscriber's token and credentials or a Verifier's assertion of a Claimant’s identity, typically to process a transaction or grant access to information or a system. SOURCE: SP 800-63
 
