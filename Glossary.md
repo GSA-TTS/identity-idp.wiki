@@ -173,6 +173,9 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 > SOURCE: [NISTIR 7817](http://nvlpubs.nist.gov/nistpubs/ir/2012/NIST.IR.7817.pdf)
 
+**Multi-factor Authentication**
+> describes two-factor and higher levels of authentication. Anything which requires more than just a username and password is considered MFA. (eg. passphrase + OTP via phone, passphrase + browser fingerprint + phone OTP). Note, however, that MFA is meant to describe combining different types of authentication factors: possession, knowledge and inherence.
+
 #### -N-
 
 **Null Identity**
