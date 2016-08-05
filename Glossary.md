@@ -136,6 +136,8 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Identity Trust Framework**
 
+**Identity Verification (IdV)**
+
 #### -J-
 
 #### -K-
@@ -163,6 +165,8 @@ The goal of the glossary is to define common Identity terms so that all parties 
 #### -M-
 
 **Matching Service**
+
+**Meaningless But Unique Number (MBUN)**
 
 **Modeling for Authentication Solution**
 > Two Party Model - User and Service Provider
