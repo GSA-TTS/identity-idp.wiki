@@ -187,6 +187,10 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 #### -O-
 
+**One Time Password (OTP)**
+
+> Token valid for one use. See https://en.wikipedia.org/wiki/One-time_password
+
 #### -P-
 
 **Personally Identifiable Information (PII)**
