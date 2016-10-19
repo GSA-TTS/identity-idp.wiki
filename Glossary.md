@@ -1,47 +1,48 @@
-### There are many different definitions for terms in the Identity Management ecosystem; here are those terms and their definitions. 
+**There are many different definitions for terms in the Identity Management ecosystem; here are those terms and their definitions.**
 
 The goal of the glossary is to define common Identity terms so that all parties can communicate about Identity without confusion. Some terms are used differently in specific contexts or dialects; we will map where these terms are used incorrectly or interchangeably. 
 
+---
 
-***
+## A
 
-#### -A-
+### Attribute Aggregation
 
-**Attribute Aggregation**
+### Aggregation Agent
 
-**Aggregation Agent**
+### Access Decision Point
 
-**Access Decision Point**
+### Attribute-Based Access Control
 
-**Attribute-Based Access Control**
+### (Single-Source) Attribute Providers
 
-**(Single-Source) Attribute Providers**
+### (Multi-Source) Attribute Providers
 
-**(Multi-Source) Attribute Providers**
+### Attribute Exchange
 
-**Attribute Exchange**
+### Attribute Query
 
-**Attribute Query**
+### AuthN
+**Authentication**
 
-**Authentication (AuthN)**
+### (Mutual) Authentication
 
-**(Mutual) Authentication**
+### AuthZ
+**Authorization**
 
-**Authorization (AuthZ)**
+## B
 
-#### -B-
+### (Double) Blind Privacy*
+> A privacy architecture that allows the [IdP](#idp) and [RP](#rp) to collaborate with each other without the need for reading or modifying any User data traveling through the network with the intent there is zero disclosure of [PII](#pii).
 
-**(Double) Blind Privacy** 
-> A privacy architecture that allows the [IdP](#) and [RP](#) to collaborate with each other without the need for reading or modifying any User data traveling through the network with the intent there is zero disclosure of [PII](#).
-
-**(Triple) Blind Privacy**
-> A privacy architecture that includes the [Double Blind Privacy](#) model, with the addition of the [Hub](#) having zero disclosure  to User’s [PII](#).
+### (Triple) Blind Privacy
+> A privacy architecture that includes the [Double Blind Privacy](#) model, with the addition of the [Hub](#) having zero disclosure  to User’s [PII](#pii).
 
 > SOURCE [Privacy By Design](https://www.ipc.on.ca/images/Resources/operationalizing-pbd-guide.pdf) | [SecureKey](http://securekey.com/wp-content/uploads/2015/09/SK-UN117-Trust-Framework-SecureKey-Concierge-Canada.pdf)
 
-#### -C-
+## C
 
-**Credential**
+### Credential
 
 > An object or data structure that authoritatively binds an identity (and optionally, additional attributes) to a token possessed and controlled by a Subscriber. 
 > SOURCE: [SP 800-63](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
@@ -52,123 +53,129 @@ The goal of the glossary is to define common Identity terms so that all parties 
 > Evidence or testimonials that support a claim of identity or assertion of an attribute and usually are intended to be used more than once.
 > SOURCE: [CNSSI-4009](http://www.ncsc.gov/nittf/docs/CNSSI-4009_National_Information_Assurance.pdf) | [Searchable Source](http://www.fismapedia.org/index.php/Category:CNSSI_4009_Terms)
 
-**Credential Service Provider (CSP)**
-> A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#) and [Verifiers](#) that it operates. A CSP may be an independent third party, or may issue credentials for its own use.
+### CSP
+**Credential Service Provider**
+> A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#ra) and [Verifiers](#verifier) that it operates. A CSP may be an independent third party, or may issue credentials for its own use.
 > SOURCE: [SP 800-63](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
 
-> A CSP is often also an [IdP](#).
+> A CSP is often also an [IdP](#idp).
 
-#### -D-
+## D
 
-#### -E-
+## E
 
-**Encryption**
+### Encryption
 
-**(Public Key) Encryption**
+### (Public Key) Encryption
 
-**(Symmetric) Encryption**
+### (Symmetric) Encryption
 	
-**(Asymmetric) Encryption**
+### (Asymmetric) Encryption
 
-**Entitlement**
+### Entitlement
 >Documents that indicate that the holder is eligible for a service or benefit, such as health care.
 
 >A set of rules, defined by the IT resource owner, for managing access to a resource (asset, service, or entity) and for what purpose.  A User's level of access is conditioned not only by your identity but is also likely to be constrained by a number of further security considerations.
 
 >SOURCE [Entities and Entitlement](http://blog.opengroup.org/2012/08/07/entities-and-entitlement-the-bigger-picture-of-identity-management/)
 
-**Evidence Verifier**
+### Evidence Verifier
 
-**Evidence Verification**
+### Evidence Verification
 	
-**Evidence Verification Service**
+### Evidence Verification Service
 
-#### -F-
+## F
 
-**Federation**
+### Federation
 
-**Fraud Detection**	
+### Fraud Detection*
 
-**Fraud Indicator**
+### Fraud Indicator
 
-**Fraud Signaling**
+### Fraud Signaling
 
-#### -G-
+## G
 
-#### -H-
+## H
 
-**Hash**
+### Hash
 
-**Hashing Algorithm**
+### Hashing Algorithm
 
-**Hub**
->Hub is the idea of an identity "traffic controller" that interacts with requesters and requestees during an identity authentication workflow. It "manages communications between Users, [RP](#) and [IdP](#). It makes sure that users can _assert_ their identities securely and safely, and that relying parties can be confident that users are who they say they are." 
+### Hub
+>Hub is the idea of an identity "traffic controller" that interacts with requesters and requestees during an identity authentication workflow. It "manages communications between Users, [RP](#rp) and [IdP](#idp). It makes sure that users can _assert_ their identities securely and safely, and that relying parties can be confident that users are who they say they are."
 
 >On the basis of this _assertion_, the Hub can aid in making an access control decision - it can decide whether to perform some service for the connecting parties. _Will be revised as we make progress_ 
 
 >SOURCE: [Wikipedia](https://en.wikipedia.org/wiki/Security_Assertion_Markup_Language) | [UK Digital Services](https://www.gov.uk/service-manual/identity-assurance)
 
-#### -I-
+## I
 
-**Identity Access Management (IAM)**
+### IAM
+**Identity Access Management**
 
-**Identity Attribute**
+### Identity Attribute
 > A property of a Digital Subject that may have zero or more values. Generally known as an "attribute" (name, first name, shoe size, social security number, religion, marital status, etc.) in digital form (so it's attached to a Digital Subject). The attributes exist whether or not they have a value and whether or not they're part of a Claim.
 
-**Identity Account Management**
+### Identity Account Management
 
-**Identity Broker Service**
+### Identity Broker Service
 
-**Identity Proofing**
+### Identity Proofing
 > The process by which a CSP and a RA collect and verify information about a person for the purpose of issuing credentials to that person.
 
-**Identity Provider (IdP)**
+### IdP
+**Identity Provider**
+
 > An Identity Provider, also known as Identity Assertion Provider, is responsible for (a) providing identifiers for users looking to interact with a system, and (b) asserting to such a system that such an identifier presented by a user is known to the provider, and (c) possibly providing other information about the user that is known to the provider.
 
 > An Identity Provider can be described as a Service Provider for storing identity profiles and offering incentives to other SPs with the aim of federating user identities. 
 
-**(Null) Identity**
+### (Null) Identity
 
-**Identity Resolution**	
+### Identity Resolution*
 > The ability to distinguish a person from all others within the context of the total population of persons of interest.
 
-**Identity Score**
+### Identity Score
 
-**Identity Trust Framework**
+### Identity Trust Framework
 
-**Identity Verification (IdV)**
+### IdV
+**Identity Verification**
 
-#### -J-
+## J
 
-#### -K-
+## K
 
-**Key**
+### Key
 
-**(Public) Key**
+### (Public) Key
 
-**(Public) Key Infrastructure**
+### (Public) Key Infrastructure
 
-**(Symmetric) Key**
+### (Symmetric) Key
 
-**(Asymmetric) Key**
+### (Asymmetric) Key
 
-#### -L-
+## L
 
-**Local ID**
+### Local ID
 	
-**Local Matching Service**
+### Local Matching Service
 
-**Local Matching Service Datastore**
+### Local Matching Service Datastore
 
-**Level Of Assurance (LOA)**
+### LOA
+**Level Of Assurance**
 
-#### -M-
+## M
 
-**Matching Service**
+### Matching Service
 
-**Meaningless But Unique Number (MBUN)**
+### Meaningless But Unique Number (MBUN)
 
-**Modeling for Authentication Solution**
+### Modeling for Authentication Solution
 > Two Party Model - User and Service Provider
 
 > Three Party Model - User, Identity Provider and Service Provider
@@ -177,67 +184,74 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 > SOURCE: [NISTIR 7817](http://nvlpubs.nist.gov/nistpubs/ir/2012/NIST.IR.7817.pdf)
 
-**Multi-factor Authentication**
+### Multi-factor Authentication
 > describes two-factor and higher levels of authentication. Anything which requires more than just a username and password is considered MFA. (eg. passphrase + OTP via phone, passphrase + browser fingerprint + phone OTP). Note, however, that MFA is meant to describe combining different types of authentication factors: possession, knowledge and inherence.
 
-#### -N-
+## N
 
-**Null Identity**
+### Null Identity
 >  An identity record present in the database that is missing one or more of the attributes included in an analysis that causes a search error and renders that record invalid for the purpose of the analysis.
 
-#### -O-
+## O
 
-**One Time Password (OTP)**
+### One Time Password (OTP)
 
 > Token valid for one use. See https://en.wikipedia.org/wiki/One-time_password
 
-#### -P-
+## P
 
-**Personally Identifiable Information (PII)**
+### PII
+**Personally Identifiable Information**
 
-**Privilege**
+### Privilege
 
-**Provider ID**
+### Provider ID
 
-**Provisioning**
+### Provisioning
 
-**(Just-In-Time) Provisioning**
+### (Just-In-Time) Provisioning
 
-**(De)provisioning**
+### (De)provisioning
 
-#### -Q-
+## Q
 
-#### -R-
+## R
 
+### RP
 **Relying Party**
+
 > An entity that relies upon the subscriber’s credentials, typically to process a transaction or grant access to information or a system. 
 
 > SOURCE: [CNSSI-4009](http://www.ncsc.gov/nittf/docs/CNSSI-4009_National_Information_Assurance.pdf) | [Searchable Source](http://www.fismapedia.org/index.php/Category:CNSSI_4009_Terms)
 
 > An entity that relies upon the Subscriber's token and credentials or a Verifier's assertion of a Claimant’s identity, typically to process a transaction or grant access to information or a system. SOURCE: SP 800-63
 
-**Registration Authority (RA)**
+### RA
+**Registration Authority**
+
 > A trusted entity that establishes and vouches for the identity or attributes of a Subscriber to a CSP. The RA may be an integral part of a CSP, or it may be independent of a CSP, but it has a relationship to the CSP(s).
 
-**Risk**
+### Risk
 
-**Risk Factor**
+### Risk Factor
 
-#### -S-
+## S
 
-**Service Provider (SP)**
+### SP
+**Service Provider**
 
-**Single LogOut (SLO)**
+### SLO
+**Single LogOut**
 
-#### -T-
+## T
 
-**Trust Framework Solutions**
+### Trust Framework Solutions
 
-#### -U-
+## U
 
-#### -V-
+## V
 
-**Verifier**
+### Verifier
 > An entity that verifies the Claimant’s identity by verifying the
 Claimant’s possession and control of a token using an authentication
 protocol. To do this, the Verifier may also need to validate
@@ -249,10 +263,10 @@ identity. A verifier includes the functions necessary for engaging in
 authentication exchanges.
 >SOURCE: FIPS 196
 
-#### -W-
+## W
 
-#### -X-
+## X
 
-#### -Y-
+## Y
 
-#### -Z-
+## Z
