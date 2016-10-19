@@ -42,6 +42,10 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 ## C
 
+### CCN
+
+**Credit Card Number**
+
 ### Credential
 
 > An object or data structure that authoritatively binds an identity (and optionally, additional attributes) to a token possessed and controlled by a Subscriber. 
