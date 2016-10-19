@@ -227,6 +227,8 @@ The goal of the glossary is to define common Identity terms so that all parties 
 
 **Service Provider (SP)**
 
+**Single LogOut (SLO)**
+
 #### -T-
 
 **Trust Framework Solutions**
