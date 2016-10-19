@@ -36,7 +36,7 @@ The goal of the glossary is to define common Identity terms so that all parties 
 > A privacy architecture that allows the [IdP](#idp) and [RP](#rp) to collaborate with each other without the need for reading or modifying any User data traveling through the network with the intent there is zero disclosure of [PII](#pii).
 
 ### (Triple) Blind Privacy
-> A privacy architecture that includes the [Double Blind Privacy](#) model, with the addition of the [Hub](#) having zero disclosure  to User’s [PII](#pii).
+> A privacy architecture that includes the [Double Blind Privacy](#double-blind-privacy) model, with the addition of the [Hub](#hub) having zero disclosure  to User’s [PII](#pii).
 
 > SOURCE [Privacy By Design](https://www.ipc.on.ca/images/Resources/operationalizing-pbd-guide.pdf) | [SecureKey](http://securekey.com/wp-content/uploads/2015/09/SK-UN117-Trust-Framework-SecureKey-Concierge-Canada.pdf)
 
