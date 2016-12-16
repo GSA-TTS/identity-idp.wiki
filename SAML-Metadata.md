@@ -57,26 +57,3 @@
   <ContactPerson contactType="technical"></ContactPerson>
 </EntityDescriptor>
 ```
-
-SP metadata – https://upaya-idp-dev.18f.gov/users/auth/saml/metadata
-
-```xml
-<?xml version='1.0' encoding='UTF-8'?>
-<md:EntityDescriptor xmlns:md='urn:oasis:names:tc:SAML:2.0:metadata' entityID='https://upaya-idp-dev.18f.gov/users/auth/saml'>
- <md:SPSSODescriptor protocolSupportEnumeration='urn:oasis:names:tc:SAML:2.0:protocol' AuthnRequestsSigned='true' WantAssertionsSigned='true'>
-  <md:NameIDFormat>
-   urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress
-  </md:NameIDFormat>
-  <md:AssertionConsumerService Binding='urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST' Location='https://upaya-idp-dev.18f.gov/users/auth/saml/callback' isDefault='true' index='0'/>
-  <md:KeyDescriptor use='signing'>
-   <ds:KeyInfo xmlns:ds='http://www.w3.org/2000/09/xmldsig#'>
-    <ds:X509Data>
-     <ds:X509Certificate>
-      ...
-     </ds:X509Certificate>
-    </ds:X509Data>
-   </ds:KeyInfo>
-  </md:KeyDescriptor>
- </md:SPSSODescriptor>
-</md:EntityDescriptor>
-```
