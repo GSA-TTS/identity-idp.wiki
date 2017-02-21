@@ -102,7 +102,7 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 - **Something you carry** (like a telephone or PIV card) _Usually referred to as **something you have**
 - **Something your body has** (like a fingerprint) _Usually referred to as **something you are**
 
-Multi-factor authentication is a process that requires users to present valid examples of multiple factors. NB: We have rewritten the names of the factors for greater clarity and precision. _See also **Authentication**, **Two-Factor Authentication** and **Multi-Factor Authentication**_ definitions.
+> Multi-factor authentication is a process that requires users to present valid examples of multiple factors. NB: We have rewritten the names of the factors for greater clarity and precision. _See also **Authentication**, **Two-Factor Authentication** and **Multi-Factor Authentication**_ definitions.
 
 ### Federation
 
