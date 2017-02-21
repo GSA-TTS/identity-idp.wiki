@@ -24,8 +24,12 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ### Attribute Query
 
-### AuthN
-**Authentication**
+### Authentication
+**AuthN**
+> Authentication is the process by which users prove that their identities belong to them.
+
+### Authentication application (app)
+> An authentication application is a mobile security application that generates sign-in passcodes; a few examples include Google Authenticator and Authy. These apps allow users to generate codes even without an internet connection or mobile service.
 
 ### (Mutual) Authentication
 
@@ -49,7 +53,6 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 **Credit Card Number**
 
 ### Credential
-
 > An object or data structure that authoritatively binds an identity (and optionally, additional attributes) to a token possessed and controlled by a Subscriber. 
 > SOURCE: [SP 800-63](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
 
@@ -59,8 +62,8 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 > Evidence or testimonials that support a claim of identity or assertion of an attribute and usually are intended to be used more than once.
 > SOURCE: [CNSSI-4009](http://www.ncsc.gov/nittf/docs/CNSSI-4009_National_Information_Assurance.pdf) | [Searchable Source](http://www.fismapedia.org/index.php/Category:CNSSI_4009_Terms)
 
-### CSP
-**Credential Service Provider**
+### Credential Service Provider
+**CSP**
 > A trusted entity that issues or registers Subscriber tokens and issues electronic credentials to Subscribers. The CSP may encompass [Registration Authorities (RAs)](#ra) and [Verifiers](#verifier) that it operates. A CSP may be an independent third party, or may issue credentials for its own use.
 > SOURCE: [SP 800-63](http://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63-2.pdf)
 
@@ -93,6 +96,14 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ## F
 
+### Factor
+> A factor is a type of evidence that users can provide to prove they own an identity record or an account. There are three types of factors:
+- **Something you know** (like a password)
+- **Something you carry** (like a telephone or PIV card) _Usually referred to as **something you have**
+- **Something your body has** (like a fingerprint) _Usually referred to as **something you are**
+
+Multi-factor authentication is a process that requires users to present valid examples of multiple factors. NB: We have rewritten the names of the factors for greater clarity and precision. _See also **Authentication**, **Two-Factor Authentication** and **Multi-Factor Authentication**_ definitions.
+
 ### Federation
 
 ### Fraud Detection*
@@ -121,8 +132,11 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 ### IAM
 **Identity Access Management**
 
+### Identity
+> In everyday usage, **identity** refers to the characteristics, qualities, beliefs, and other factors that make a particular individual or group different from others. The technical definition of the word is much more precise. An **identity** is a record or statement that describes a person or thing. In the case of identity assurance and management, it refers to who or what an entity is, defined by certain attributes.
+
 ### Identity Attribute
-> A property of a Digital Subject that may have zero or more values. Generally known as an "attribute" (name, first name, shoe size, social security number, religion, marital status, etc.) in digital form (so it's attached to a Digital Subject). The attributes exist whether or not they have a value and whether or not they're part of a Claim.
+> A property of a Digital Subject that may have zero or more values. Generally known as an **attribute** (name, first name, shoe size, Social Security number, religion, marital status, and so on) in digital form, an attribute is attached to a Digital Subject. The attributes exist whether or not they have a value and whether or not they're part of a Claim.
 
 ### Identity Account Management
 
@@ -133,7 +147,6 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ### IdP
 **Identity Provider**
-
 > An Identity Provider, also known as Identity Assertion Provider, is responsible for (a) providing identifiers for users looking to interact with a system, and (b) asserting to such a system that such an identifier presented by a user is known to the provider, and (c) possibly providing other information about the user that is known to the provider.
 
 > An Identity Provider can be described as a Service Provider for storing identity profiles and offering incentives to other SPs with the aim of federating user identities. 
@@ -166,6 +179,15 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ## L
 
+### Level of Assurance
+**LOA**
+> Level of Assurance describes the degree of confidence in the vetting processes required for a user leading up to and including an authentication. With login.gov, it's the degree of confidence we require and that partner government agencies require ["that a user is who they say they are"] (https://alphagov.github.io/identity-assurance-documentation/shared/glossary.html), per [Gov.UK Verify] (https://www.gov.uk/government/publications/introducing-govuk-verify/introducing-govuk-verify), Great Britain's identity assurance service.
+
+> * Level of Assurance 1 (LOA1): Used when an entity needs to know that the same user is returning to the service but doesn’t need to know who that user is; low confidence in the asserted identity’s validity.
+> * Level of Assurance 2 (LOA2): Used when an entity needs to know who the user is and that they're real; some confidence in the asserted identity’s validity. 
+> * Level of Assurance 3 (LOA3): Used when an entity needs to know beyond reasonable doubt who the user is and that they are a real person; high confidence in the asserted identity’s validity. 
+> * Level of Assurance 4 (LOA4): Used when an entity needs to know beyond reasonable doubt who the user is and that they are a real person, usually involving biometric verification or unique identifiers such as fingerprints, retina and iris patterns, signatures, and DNA; very high confidence in the asserted identity’s validity.
+
 ### Local ID
 	
 ### Local Matching Service
@@ -191,7 +213,7 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 > SOURCE: [NISTIR 7817](http://nvlpubs.nist.gov/nistpubs/ir/2012/NIST.IR.7817.pdf)
 
 ### Multi-factor Authentication
-> describes two-factor and higher levels of authentication. Anything which requires more than just a username and password is considered MFA. (eg. passphrase + OTP via phone, passphrase + browser fingerprint + phone OTP). Note, however, that MFA is meant to describe combining different types of authentication factors: possession, knowledge and inherence.
+> Multi-factor authentication describes two-factor and higher levels of authentication. Anything that requires more than just a username and password is considered MFA (eg. passphrase + OTP via phone, passphrase + browser fingerprint + phone OTP). Note, however, that MFA is meant to describe combining different types of authentication factors: possession, knowledge, and inherence.
 
 ## N
 
@@ -201,10 +223,17 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 ## O
 
 ### One Time Password (OTP)
-
 > Token valid for one use. See https://en.wikipedia.org/wiki/One-time_password
 
 ## P
+
+### Passcode
+> A **passcode** works like a password but uses only numbers. In previous iterations, login.gov used **one-time passcode** to refer to the six-digit code sent during phone confirmation. However, usability tests suggested that the one-two sequence of **two-factor authentication** and **one-time passcode** might be misleading to non-experts. 
+* In technical documentation, use **one-time passcode** on first reference, OTP on second. Don’t use **one-time password** or **TOTP** unless it is clearly explained as an alternate term. 
+* Never use these alternatives in the interface. Instead, **use "security code"** to refer to any OTP sent to confirm device ownership. 
+
+### Password
+> A collection of random characters (words and numerals) or short words used to access an account. It has no spaces. A **passphrase** is a password with spaces in it. **For interface copy, we will use "password" over "passphrase,"** which might be more technically accurate but is likely less recognizable to the intended enduser.
 
 ### PII
 **Personally Identifiable Information**
@@ -225,7 +254,6 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ### RP
 **Relying Party**
-
 > An entity that relies upon the subscriber’s credentials, typically to process a transaction or grant access to information or a system. 
 
 > SOURCE: [CNSSI-4009](http://www.ncsc.gov/nittf/docs/CNSSI-4009_National_Information_Assurance.pdf) | [Searchable Source](http://www.fismapedia.org/index.php/Category:CNSSI_4009_Terms)
@@ -234,7 +262,6 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ### RA
 **Registration Authority**
-
 > A trusted entity that establishes and vouches for the identity or attributes of a Subscriber to a CSP. The RA may be an integral part of a CSP, or it may be independent of a CSP, but it has a relationship to the CSP(s).
 
 ### Risk
@@ -243,8 +270,12 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ## S
 
-### SP
-**Service Provider**
+### SAML
+**Security Assertion Markup Language**
+
+### Service Provider
+**SP**
+>An application (or applications) within an ecosystem that provides a service to users; examples of SPs that relate to login.gov include vets.gov, myssa, and ELIS.
 
 ### SLO
 **Single LogOut**
@@ -253,9 +284,22 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ### Trust Framework Solutions
 
+### Two-factor authentication or two-step authentication 
+>Also called 2FA and two-factor authentication, two-step authentication is a way of logging into a website that increases security by requiring a password plus something else such as a physical trait, a PIN, or location or time of a login attempt. Two-factor authentication makes users' accounts more secure by requiring a mobile device (a phone or a tablet) as well as a password to sign in, reducing the threat of attackers being able to hack their way into accounts. 
+
 ## U
 
+### User
+> A user is the person accessing the government service via login.gov. For clarity, refer to agency partners as **partners** or **integrators**. 
+
+
 ## V
+
+### Verification 
+> Identity proofing or verifying the identity of a user requires that user to provide information about themselves and answering questions to prove that they're really who they say they are. When login.gov conducts identity proofing, we need users to give us:
+* An government-issued identifier such as their Social Security number 
+* Financial or utility account information
+* An address on record with an institution that also verified (such as a phone company or a mortgage holder)
 
 ### Verifier
 > An entity that verifies the Claimant’s identity by verifying the
