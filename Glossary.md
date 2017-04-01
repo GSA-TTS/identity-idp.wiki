@@ -282,6 +282,12 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ## T
 
+### Time-based one-time password (TOTP)
+This is the code that would be displayed on a user's authenticator app, such as Google Authenticator.
+> https://en.wikipedia.org/wiki/Time-based_One-time_Password_Algorithm
+
+> https://tools.ietf.org/html/rfc6238
+
 ### Trust Framework Solutions
 
 ### Two-factor authentication or two-step authentication 
