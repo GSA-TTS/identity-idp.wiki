@@ -288,6 +288,9 @@ This is the code that would be displayed on a user's authenticator app, such as 
 
 > https://tools.ietf.org/html/rfc6238
 
+### TTP
+Short for [Trusted Traveler Programs](https://ttp.cbp.dhs.gov/).
+
 ### Trust Framework Solutions
 
 ### Two-factor authentication or two-step authentication 
