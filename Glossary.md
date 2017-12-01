@@ -14,6 +14,9 @@ An "industry" glossary worth scanning: http://solutionsreview.com/identity-manag
 
 ### Access Decision Point
 
+### AAMVA
+Stands for American Association of Motor Vehicle Administrators
+
 ### Attribute-Based Access Control
 
 ### (Single-Source) Attribute Providers
